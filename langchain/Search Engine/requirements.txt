@@ -1,0 +1,11 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+langchain-text-splitters
+openai
+langchain-groq
+duckduckgo-search
+pymupdf
+arxiv
+wikipedia

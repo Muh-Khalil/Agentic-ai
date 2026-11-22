@@ -1,0 +1,10 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+pandas
+langchain-groq
+validators==0.28.1
+youtube_transcript_api
+unstructured
+pytube

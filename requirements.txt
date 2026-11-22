@@ -1,0 +1,13 @@
+## Requirements for Langchain
+langchain
+langchain-openai
+python-dotenv
+langchain_community
+langchain_core
+streamlit
+
+#The packages used in langgraph
+pydantic
+langchain
+langgraph
+typing_extensions
