@@ -11,3 +11,9 @@ pydantic
 langchain
 langgraph
 typing_extensions
+langchain-groq
+arxiv
+wikipedia
+langchain-mcp-adapters
+mcp
+fastmcp

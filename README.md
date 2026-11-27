@@ -1,4 +1,4 @@
-# 🚀 Generative AI & Agentic AI with LangChain & LangGraph
+# 🚀 Agentic AI with LangChain & LangGraph
 
 A modular repository featuring hands-on **Generative AI** applications, **Agentic Workflows**, and **State Machine Orchestrations** built using **LangChain**, **LangGraph**, and modern LLMs (Google Gemini, Groq / Llama 3 / Gemma).
 
@@ -9,7 +9,7 @@ A modular repository featuring hands-on **Generative AI** applications, **Agenti
 The repository is structured into two core tracks:
 
 ```
-Generative AI/
+Agentic AI/
 ├── langchain/                       # Track 1: Chains, Toolkits & Interactive Web Agents
 │   ├── 1-Q&A chatbot/               # Conversational Q&A with Gemini, LCEL & LangSmith
 │   ├── Chat SQL/                    # SQL Database Agent (SQLite & MySQL)
